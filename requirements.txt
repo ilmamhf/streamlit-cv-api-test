@@ -49,7 +49,7 @@ numpy==2.4.6
     #   ultralytics-thop
 nvidia-ml-py==13.610.43
     # via ultralytics
-opencv-python==4.13.0.92
+opencv-python-headless==4.13.0.92
     # via ultralytics
 packaging==26.2
     # via matplotlib
