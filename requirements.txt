@@ -43,14 +43,17 @@ numpy==2.4.6
     #   contourpy
     #   matplotlib
     #   opencv-python
+    #   opencv-python-headless
     #   scipy
     #   torchvision
     #   ultralytics
     #   ultralytics-thop
 nvidia-ml-py==13.610.43
     # via ultralytics
-opencv-python-headless==4.13.0.92
+opencv-python==4.13.0.92
     # via ultralytics
+opencv-python-headless==4.13.0.92
+    # via streamlit-cv-api-test (pyproject.toml)
 packaging==26.2
     # via matplotlib
 pillow==12.2.0
